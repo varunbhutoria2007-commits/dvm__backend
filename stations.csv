@@ -1,0 +1,11 @@
+id,name,line
+1,Station A,Line1
+2,Station B,Line1
+3,Station C,Line1
+4,Station D,Line2
+5,Station E,Line2
+6,Station F,Line2
+7,Central Station,Line1,Line2
+8,Station G,Line3
+9,Station H,Line3
+10,Transfer Point,Line2,Line3

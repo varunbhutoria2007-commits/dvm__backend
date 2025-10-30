@@ -1,0 +1,2 @@
+ticket_id,user_id,origin,destination,price,path,instructions,purchase_date
+1,1,1,6,4.0,"[1, 2, 3, 7, 6]","[""Start at Station A"", ""Take Line1 line towards Station B"", ""Transfer at Central Station (complex transfer)""]",2025-10-28 13:14:31
